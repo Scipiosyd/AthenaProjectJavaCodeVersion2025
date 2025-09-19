@@ -1,0 +1,56 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-padding: 20;
+    -fx-background-color: #f9f9f9; /* Light gray background */
+}
+
+.table-view {
+    -fx-background-color: #ffffff; /* Table background */
+}
+
+.table-view .column-header {
+    -fx-background-color: yellow; /* Column header background */
+    -fx-text-fill: black; /* Column header text color */
+}
+
+.table-view .table-cell {
+    -fx-background-color: white; /* Default cell background */
+    -fx-text-fill: black; /* Default text color */
+}
+
+.table-view .table-cell:hover {
+    -fx-background-color: #f1f1f1; /* Light gray on hover */
+}
+
+.button {
+    -fx-background-color: #007bff; /* Blue background */
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10 15;
+    -fx-background-radius: 5;
+}
+
+.button:hover {
+    -fx-background-color: #0056b3; /* Darker blue on hover */
+}
+
+.button:pressed {
+    -fx-background-color: #004494; /* Darker blue when pressed */
+}
+
+/* Alert styles */
+.alert {
+    -fx-font-size: 14px;
+    -fx-text-fill: #d9534f; /* Bootstrap danger color */
+    -fx-background-color: #f9d6d5; /* Light red background for alerts */
+    -fx-padding: 10;
+    -fx-border-radius: 5;
+    -fx-border-color: #d9534f;
+}
+
+.alert-success {
+    -fx-text-fill: #5cb85c; /* Bootstrap success color */
+    -fx-background-color: #dff0d8; /* Light green background for success */
+    -fx-border-color: #5cb85c; /* Green border for success */
+}

@@ -1,0 +1,8 @@
+.table-view .table-row-cell:selected {
+    -fx-background-color: #007BFF; /* Blue background for selected row */
+    -fx-text-fill: white; /* White text for selected row */
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #B0C4DE; /* Light blue on hover */
+}

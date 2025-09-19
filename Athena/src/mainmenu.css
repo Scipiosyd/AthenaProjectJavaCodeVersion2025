@@ -1,0 +1,25 @@
+.menu-button {
+    -fx-font-size: 20px;           /* Large font size */
+    -fx-padding: 15px 30px;        /* Padding for larger button size */
+    -fx-background-color: #3498db; /* Blue background */
+    -fx-text-fill: white;          /* White text color */
+    -fx-background-radius: 10px;   /* Rounded corners */
+    -fx-cursor: hand;              /* Hand cursor on hover */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 5);
+}
+
+.menu-button:hover {
+    -fx-background-color: #2980b9; /* Darker blue on hover */
+}
+
+.menu-button:pressed {
+    -fx-background-color: #1e6f93; /* Even darker blue when clicked */
+}
+
+/* Highlight effect for focused buttons */
+/*.menu-button:focused {
+    -fx-background-color: #007acc; /* Lighter blue for focused state */
+/*    -fx-border-color: #ffffff;     /* White border for focus */
+/*    -fx-border-width: 2px;         /* Width of the border */
+ /*   -fx-border-radius: 10px;       /* Rounded corners for border */
+/*}

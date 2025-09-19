@@ -1,0 +1,80 @@
+/* styles.css */
+
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-padding: 20;
+    -fx-background-color: #f9f9f9; /* Light gray background */
+}
+
+.vbox {
+    -fx-alignment: center;
+}
+
+.text-field {
+    -fx-padding: 10;
+    -fx-font-size: 14px;
+    -fx-background-color: #ffffff; /* White background for text fields */
+    -fx-border-color: #cccccc; /* Light gray border */
+    -fx-border-radius: 5;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.1), 5, 0.0, 0, 1); /* Soft shadow effect */
+}
+
+.text-field:focused {
+    -fx-border-color: #007bff; /* Blue border on focus */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 123, 255, 0.5), 5, 0.0, 0, 1); /* Highlight shadow on focus */
+}
+
+.button {
+    -fx-background-color: #007bff; /* Blue background */
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10 15;
+    -fx-background-radius: 5;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 5, 0.0, 0, 1); /* Shadow effect for buttons */
+}
+
+.button:hover {
+    -fx-background-color: #0056b3; /* Darker blue on hover */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 5, 0.0, 0, 1); /* Shadow on hover */
+}
+
+.button:pressed {
+    -fx-background-color: #004494; /* Darker blue when pressed */
+}
+
+.list-view {
+    -fx-background-color: #ffffff; /* White background for list view */
+    -fx-border-color: #cccccc; /* Light gray border */
+    -fx-border-radius: 5;
+}
+
+.list-view .list-view-cell {
+    -fx-padding: 10;
+    -fx-background-color: transparent; /* Transparent background */
+}
+
+.list-view .list-view-cell:hover {
+    -fx-background-color: #f1f1f1; /* Light gray on hover */
+}
+
+.label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #333; /* Darker text color */
+}
+
+.alert {
+    -fx-font-size: 14px;
+    -fx-text-fill: #d9534f; /* Bootstrap danger color */
+    -fx-background-color: #f9d6d5; /* Light red background for alerts */
+    -fx-padding: 10;
+    -fx-border-radius: 5;
+    -fx-border-color: #d9534f;
+    -fx-background-insets: 2; /* Slight padding to the background */
+}
+
+.alert-success {
+    -fx-text-fill: #5cb85c; /* Bootstrap success color */
+    -fx-background-color: #dff0d8; /* Light green background for success */
+    -fx-border-color: #5cb85c; /* Green border for success */
+}

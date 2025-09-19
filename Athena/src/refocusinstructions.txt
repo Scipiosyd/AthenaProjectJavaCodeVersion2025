@@ -1,0 +1,60 @@
+✅ Update DetailScreen to accept the owner stage
+🔧 Step 1: Modify the constructor
+Update the DetailScreen class to accept a Stage reference to the main app window (likely managed by SuburbApp2):
+
+
+public class DetailScreen {
+    private Suburb suburb;
+    private Stage ownerStage;
+
+    public DetailScreen(Suburb suburb, Stage ownerStage) {
+        this.suburb = suburb;
+        this.ownerStage = ownerStage;
+    }
+🔧 Step 2: Use the owner stage in showViewScreen()
+Add this near the top of showViewScreen():
+
+
+Stage stage = new Stage();
+stage.setTitle("Suburb Details");
+
+if (ownerStage != null) {
+    stage.initOwner(ownerStage);
+    stage.initModality(Modality.WINDOW_MODAL);
+}
+And after stage.showAndWait();:
+
+
+if (ownerStage != null) {
+    ownerStage.toFront();
+    ownerStage.requestFocus();
+}
+✅ Update how you call DetailScreen from SuburbApp2
+Wherever you're calling DetailScreen (probably something like this):
+
+
+new DetailScreen(selectedSuburb).showViewScreen();
+Update it to pass the main Stage:
+
+
+new DetailScreen(selectedSuburb, primaryStage).showViewScreen();
+📝 If SuburbApp2 is your main application class, you can store the main stage like this in start(Stage primaryStage):
+
+
+public class SuburbApp2 extends Application {
+    private Stage primaryStage;
+
+    @Override
+    public void start(Stage primaryStage) {
+        this.primaryStage = primaryStage;
+        // ... your app setup ...
+    }
+
+    public Stage getPrimaryStage() {
+        return primaryStage;
+    }
+}
+Then when calling DetailScreen, pass:
+
+
+new DetailScreen(selectedSuburb, getPrimaryStage()).showViewScreen();  //may not be necessary
